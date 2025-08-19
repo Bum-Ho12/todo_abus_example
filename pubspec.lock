@@ -4,10 +4,9 @@ packages:
   abus:
     dependency: "direct main"
     description:
-      name: abus
-      sha256: "1413fc93f37a94fa75929ea6e66456c368843142a99d099708d1959d3b2ea05b"
-      url: "https://pub.dev"
-    source: hosted
+      path: "../abus"
+      relative: true
+    source: path
     version: "0.0.2"
   async:
     dependency: transitive
@@ -172,13 +171,13 @@ packages:
     source: hosted
     version: "1.9.1"
   provider:
-    dependency: transitive
+    dependency: "direct main"
     description:
       name: provider
-      sha256: "4abbd070a04e9ddc287673bf5a030c7ca8b685ff70218720abab8b092f53dd84"
+      sha256: "4e82183fa20e5ca25703ead7e05de9e4cceed1fbd1eadc1ac3cb6f565a09f272"
       url: "https://pub.dev"
     source: hosted
-    version: "6.1.5"
+    version: "6.1.5+1"
   sky_engine:
     dependency: transitive
     description: flutter

@@ -21,8 +21,11 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
-  abus: ^0.0.2
+  # abus: ^0.0.2
   flutter_bloc: ^9.1.1
+  abus:
+    path: ../abus
+  provider: ^6.1.5+1
 
 dev_dependencies:
   flutter_test:
